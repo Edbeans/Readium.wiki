@@ -24,7 +24,9 @@ Readium is an online publishing platform, allowing both amateur and professional
   + Users have a public profile of their own stories
 
 ### 6. Responses (03/02/2023, 1 day)
-  + Logged in users can leave responses on stories
+  + Logged in users can make responses on stories
   + Logged in users can delete responses owned by them on stories 
+  + Logged in users can edit responses owned by them on stories 
+  + Logged in users can see other responses left on stories
 
 ### 7. Production README (03/03/2023, 0.5 days)
