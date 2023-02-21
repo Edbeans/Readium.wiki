@@ -4,14 +4,14 @@
     users: {
       88: {
         id: 88,
-        first_name: "Edward",
-        last_name: "Scissorhands", 
+        firstName: "Edward",
+        lastName: "Scissorhands", 
         email: "edwardhands@hasmany.com
       },
       28: {
         id: 28,
-        first_name: "David",
-        last_name: "McCoolio",
+        firstName: "David",
+        lastName: "McCoolio",
         email: "macduper@superduper.com"
       }
     },
@@ -37,26 +37,26 @@
     applauds: {
         1: {
            id: 1, 
-           user_id: 28,
-           story_id: 1
+           userId: 28,
+           storyId: 1
         },
         2: {
            id: 2, 
-           user_id: 88,
-           story_id: 2
+           userId: 88,
+           storyId: 2
         }
     },
     responses: {
         1: {
            id: 1, 
-           user_id: 28,
-           story_id: 1,
+           userId: 28,
+           storyId: 1,
            body: "Great story!"
         },
         2: {
            id: 2, 
-           user_id: 88,
-           story_id: 2,
+           userId: 88,
+           storyId: 2,
            body: "Love this!" 
         }
     }
