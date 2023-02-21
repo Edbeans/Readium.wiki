@@ -1,39 +1,62 @@
 ```js
 {
   entities: {
-    chirps: {
+    users: {
+      88: {
+        id: 88,
+        first_name: "Edward",
+        last_name: "Scissorhands", 
+        email: "edwardhands@hasmany.com
+      },
+      28: {
+        id: 28,
+        first_name: "David",
+        last_name: "McCoolio",
+        email: "macduper@superduper.com"
+      }
+    },
+    
+    stories: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        body: "But if you had regular hands.. you'd be like everybody else!",
+        authorId: 88,
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        body: "You have 20 seconds MacDuper",
+        authorId: 28,
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        body: "My first story!",
+        authorId: 1,
       }
     },
-    users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",       
-      },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
-      }
-    },
-    likes: {
+    applauds: {
         1: {
            id: 1, 
-           userId: 2,
-           chirpId: 1
+           user_id: 28,
+           story_id: 1
+        },
+        2: {
+           id: 2, 
+           user_id: 88,
+           story_id: 2
+        }
+    }
+    responses: {
+        1: {
+           id: 1, 
+           user_id: 28,
+           story_id: 1,
+           body: "Great story!"
+        },
+        2: {
+           id: 2, 
+           user_id: 88,
+           story_id: 2,
+           body: "Love this!" 
         }
     }
   },
@@ -42,9 +65,9 @@
     modal: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    login: ["Invalid email and/or password!"],
+    responseForm: ["Cannot have an empty response!"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 88 }
 }
 ```
