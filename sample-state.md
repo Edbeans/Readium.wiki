@@ -15,7 +15,6 @@
         email: "macduper@superduper.com"
       }
     },
-    
     stories: {
       1: {
         id: 1,
@@ -44,7 +43,7 @@
            user_id: 88,
            story_id: 2
         }
-    }
+    },
     responses: {
         1: {
            id: 1, 
