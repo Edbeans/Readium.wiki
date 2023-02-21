@@ -8,13 +8,13 @@
 + `/feed`
   + `StoriesIndex`
     + `StoriesIndexItem`
-+ `/users/:user_id`
++ `/users/:id`
   + `ProfileComponent`
   + `StoriesIndex`
     + `StoriesIndexItem`
 + `/stories/new`
   + `StoryForm`
-+ `/stories/:story_id`
++ `/stories/:id`
   + `StoryShow`
-+ `/stories/:story_id/edit`
++ `/stories/:id/edit`
   + `StoryForm`
