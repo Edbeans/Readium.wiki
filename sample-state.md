@@ -18,11 +18,13 @@
     stories: {
       1: {
         id: 1,
+        title: "My First Story",
         body: "But if you had regular hands.. you'd be like everybody else!",
         authorId: 88,
       },
       2: {
         id: 2,
+        title: "My Second Story", 
         body: "You have 20 seconds MacDuper",
         authorId: 28,
       },
