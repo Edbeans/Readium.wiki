@@ -7,7 +7,7 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users` - Returns the user's information of displayed stories
++ `GET /api/users/:id` - Returns the current user's information and displayed stories
 + `POST /api/users` - Sign up 
 
 ### `session`
