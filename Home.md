@@ -6,6 +6,6 @@ Welcome to the Readium Wiki!
 
 + [Feature List](feature-list)
 + [Schema](schema)
-+ [Sample State]
++ [Sample State ](https://github.com/Edbeans/Readium/wiki/sample-state)
 + [Frontend Routes and Components]
 + [Backend Routes]
