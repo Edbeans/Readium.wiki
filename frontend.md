@@ -1,1 +1,20 @@
-frontend
+## Frontend Routes
++ `/`
+  + `Splash`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
++ `/feed`
+  + `StoriesIndex`
+    + `StoriesIndexItem`
++ `/users/:user_id`
+  + `ProfileComponent`
+  + `StoriesIndex`
+    + `StoriesIndexItem`
++ `/stories/new`
+  + `StoryForm`
++ `/stories/:story_id`
+  + `StoryShow`
++ `/stories/:story_id/edit`
+  + `StoryForm`
