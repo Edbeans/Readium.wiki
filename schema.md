@@ -41,7 +41,7 @@
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
-+  story_id` references `stories`
++ `story_id` references `stories`
 +  index on `[:story_id, :user_id], unique: true`
 + `belongs_to story`
 + `belongs_to user`
