@@ -58,6 +58,6 @@
 
 + `user_id` references `users`  
 + `story_id` references `stories`
-+ index on `[:story_id, :user_id], unique: true`
++ index on `[:story_id, :applauder_id], unique: true`
 + `belongs_to story`
 + `belongs_to user`
